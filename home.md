@@ -2,7 +2,7 @@
 title: Home Page
 description: 
 published: true
-date: 2026-10-26T06:18:58.141Z
+date: 2026-12-18T04:17:13.722Z
 tags: 
 editor: markdown
 dateCreated: 2026-07-07T02:21:20.825Z
@@ -14,7 +14,7 @@ dateCreated: 2026-07-07T02:21:20.825Z
 
 
 <div style="text-align: center;font-size: 50px;">
-  <b>BoxStation Wiki</b>
+  <b>DuskStation Wiki</b>
 </div>
 
 ---
