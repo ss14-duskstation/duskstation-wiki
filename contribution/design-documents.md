@@ -20,6 +20,7 @@ A list of all current Design Documents
 ### Atmospherics
 ## Medical
 ## Science
+- [Science Direction Outline](/contribution/design-documents/departmental/science/science-direction)
 ## Security
 ## Service
 ## Supply
